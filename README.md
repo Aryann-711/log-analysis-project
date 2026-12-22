@@ -19,9 +19,13 @@ Project Objectives
 6.Generate security reports.
 
 Technologies
+
 Python
+
 Linux
+
 Regular Expressions
+
 MITRE ATT&CK Framework
 
 Development Status
