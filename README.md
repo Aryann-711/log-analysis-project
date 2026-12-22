@@ -6,12 +6,17 @@ to the MITRE ATT&CK framework.
 
 Project Objectives
 
-1.Analyze Linux authentication logs
-2.Detect suspicious login activities
-3.Identify repeated failed login attempts
-4.Detect suspicious privilege escalation events
-5.Map detected activities to MITRE ATT&CK techniques
-6.Generate security reports
+1.Analyze Linux authentication logs.
+
+2.Detect suspicious login activities.
+
+3.Identify repeated failed login attempts.
+
+4.Detect suspicious privilege escalation events.
+
+5.Map detected activities to MITRE ATT&CK techniques.
+
+6.Generate security reports.
 
 Technologies
 Python
